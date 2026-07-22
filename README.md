@@ -1,27 +1,65 @@
-# Formulario
+# Formulario de Registro con Reactive Forms - Angular 17
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 17.3.17.
+## Descripción
 
-## Development server
+Este proyecto fue desarrollado como parte del taller de Formularios Reactivos del SENA.
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+La aplicación implementa un formulario de registro utilizando Reactive Forms de Angular, aplicando validaciones integradas y un validador personalizado para verificar que las contraseñas coincidan.
 
-## Code scaffolding
+## Tecnologías utilizadas
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+- Angular 17
+- TypeScript
+- SCSS
+- Reactive Forms
 
-## Build
+## Funcionalidades
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+- Registro de usuario
+- Validaciones en tiempo real
+- Validación de correo electrónico
+- Validación de nombre de usuario
+- Validación de edad
+- Confirmación de contraseña
+- Aceptación de términos y condiciones
+- Mostrar/Ocultar contraseña
+- Resumen del registro
+- Botón deshabilitado cuando el formulario es inválido
 
-## Running unit tests
+## Instalación
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+Clonar el repositorio
 
-## Running end-to-end tests
+```bash
+git clone https://github.com/TU-USUARIO/reactive-forms-sena.git
+```
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+Ingresar al proyecto
 
-## Further help
+```bash
+cd reactive-forms-sena
+```
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+Instalar dependencias
+
+```bash
+npm install
+```
+
+Ejecutar el proyecto
+
+```bash
+ng serve
+```
+
+Abrir el navegador en:
+
+```
+http://localhost:4200/
+```
+
+## Autor
+
+Nombre: Laura Valentina Cardona Vega
+
+SENA - Tecnología en Análisis y Desarrollo de Software
