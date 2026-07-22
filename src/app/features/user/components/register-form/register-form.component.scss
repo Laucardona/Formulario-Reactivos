@@ -1,0 +1,131 @@
+:host {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f8f7fc;
+  padding: 2rem;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+form {
+  width: 100%;
+  max-width: 430px;
+  background: #ffffff;
+  padding: 2.5rem;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, .08);
+
+  h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: #4f46e5;
+    font-size: 2rem;
+    font-weight: 700;
+  }
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1.3rem;
+
+  label {
+    margin-bottom: .5rem;
+    font-weight: 600;
+    color: #444;
+  }
+
+  input[type="text"],
+  input[type="email"],
+  input[type="password"],
+  input[type="number"] {
+    padding: .9rem 1rem;
+    border-radius: 12px;
+    border: 1px solid #d6d6d6;
+    background: #fafafa;
+    font-size: .95rem;
+    transition: .25s;
+
+    &:focus {
+      outline: none;
+      background: #fff;
+      border-color: #6366f1;
+      box-shadow: 0 0 0 4px rgba(99, 102, 241, .15);
+    }
+  }
+
+  input[type="checkbox"] {
+    margin-right: .5rem;
+  }
+
+  .error {
+    margin-top: .35rem;
+    color: #dc2626;
+    font-size: .8rem;
+  }
+}
+
+input.ng-invalid.ng-touched {
+  border: 2px solid #ef4444;
+}
+
+input.ng-valid.ng-touched {
+  border: 2px solid #22c55e;
+}
+
+button {
+  width: 100%;
+  padding: .95rem;
+  margin-top: .7rem;
+  border: none;
+  border-radius: 12px;
+  background: #6366f1;
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: .25s;
+
+  &:hover:not(:disabled) {
+    background: #4f46e5;
+  }
+
+  &:disabled {
+    background: #c7c7c7;
+    cursor: not-allowed;
+  }
+}
+
+button[type="button"] {
+  background: transparent;
+  color: #6366f1;
+  border: 1px solid #6366f1;
+  margin-bottom: 1rem;
+
+  &:hover {
+    background: #6366f1;
+    color: white;
+  }
+}
+
+.resultado {
+  width: 100%;
+  max-width: 430px;
+  margin-top: 2rem;
+  padding: 2rem;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, .08);
+
+  h2 {
+    color: #4f46e5;
+    margin-bottom: 1rem;
+  }
+
+  p {
+    margin: .6rem 0;
+    color: #555;
+    font-size: .95rem;
+  }
+}
